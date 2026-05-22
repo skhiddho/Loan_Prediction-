@@ -44,9 +44,7 @@ The machine learning solution runs entirely as a single unified workflow structu
 
 7. **Part 7: Conclusion & Strategic Recommendations**
    * Detailed financial cost-justified thresholding analysis to maximize business yield while minimizing loan credit write-offs.
-
 ---
-
 ## 📊 Key Results Summary
 
 Our pipeline evaluated metrics across different modeling setups to optimize both statistical capability and true economic utility. 
@@ -55,8 +53,4 @@ Our pipeline evaluated metrics across different modeling setups to optimize both
 | :--- | :---: | :---: | :---: | :---: |
 | **Gradient Boosting + SMOTE** | **0.2985** | **0.2723** | **0.7285** | **0.050 (Cost-Justified)** |
 
-*The pipeline recognizes **Gradient Boosting combined with SMOTE handling** as the optimal candidate model configuration. The final probability threshold was systematically calibrated down to `0.050` based on a cost-benefit calculation matrix, prioritizing high risk detection over raw prediction metrics to insulate lending capital.*
-
-Make sure your Python environment has the essential requirements installed:
-```bash
-pip install kagglehub imbalanced-learn pandas numpy scikit-learn matplotlib seaborn
+*The pipeline recognizes **Gradient Boosting combined with SMOTE handling** as the optimal candidate model configuration. The final probability threshold was systematically calibrated down to `0.050` based on a cost-benefit calculation matrix, prioritizing high risk detection over raw prediction metrics to insulate lending capital.
