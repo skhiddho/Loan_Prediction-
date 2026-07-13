@@ -1,11 +1,11 @@
-# Loan_Prediction-
+# Intelligent Credit Risk Engine
 End-to-end Machine Learning pipeline for Loan Default Prediction utilizing Kaggle data, SQLite exploration, K-Means clustering, and advanced class imbalance handling (SMOTE) to optimize credit risk assessment.
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Latest-orange.svg)](https://scikit-learn.org/)
 [![Imbalanced-Learn](https://img.shields.io/badge/Imbalanced--Learn-SMOTE-red.svg)](https://imbalanced-learn.org/)
 
-This repository contains the complete, production-grade end-to-end machine learning framework developed by **Group 26** to predict borrower loan defaults. Utilizing the Kaggle Loan Default Prediction dataset, the project specifically emphasizes an advanced **Imbalance Handling Depth Track** to mitigate extreme class disparities in financial credit risks.
+This repository contains the complete, production-grade end-to-end machine learning framework developed to predict borrower loan defaults. Utilizing the Kaggle Loan Default Prediction dataset, the project specifically emphasizes an advanced **Imbalance Handling Depth Track** to mitigate extreme class disparities in financial credit risks.
 
 
 ---
@@ -47,7 +47,7 @@ The machine learning solution runs entirely as a single unified workflow structu
 ---
 ## 📊 Key Results Summary
 
-Our pipeline evaluated metrics across different modeling setups to optimize both statistical capability and true economic utility. 
+My pipeline evaluated metrics across different modeling setups to optimize both statistical capability and true economic utility. 
 
 | Model Setup | F1-Score | Recall | ROC-AUC | Threshold Configuration |
 | :--- | :---: | :---: | :---: | :---: |
